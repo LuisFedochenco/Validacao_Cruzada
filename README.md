@@ -36,8 +36,7 @@ Perguntas que o trabalho responde:
 | `Validacao_Cuzada_Colab.ipynb` | Notebook explicado, pronto para o Google Colab |
 | `main.py` | Mesmo experimento em um único script Python |
 | `requirements.txt` | Bibliotecas necessárias |
-| `proporcao_folds.png`, `roc_por_fold.png`, `roc_comparacao.png` | Gráficos gerados |
-| `Artigo_Validacao_Cruzada_ROC_AUC.pdf` | Artigo técnico |
+| `Artigo Validação Cruzada.pdf` | Artigo técnico |
 
 ## Como executar
 
