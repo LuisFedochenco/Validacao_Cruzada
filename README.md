@@ -33,7 +33,7 @@ Perguntas que o trabalho responde:
 
 | Arquivo | Descrição |
 |---|---|
-| `Validacao_Cruzada_ROC_AUC_Colab.ipynb` | Notebook explicado, pronto para o Google Colab |
+| `Validacao_Cuzada_Colab.ipynb` | Notebook explicado, pronto para o Google Colab |
 | `main.py` | Mesmo experimento em um único script Python |
 | `requirements.txt` | Bibliotecas necessárias |
 | `proporcao_folds.png`, `roc_por_fold.png`, `roc_comparacao.png` | Gráficos gerados |
