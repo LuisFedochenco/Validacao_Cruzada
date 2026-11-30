@@ -7,7 +7,7 @@ Projeto da disciplina de **Aprendizado de Máquina e Redes Neurais** – Ciênci
 - Geison Rubieltno Nunes de Souza - RA: 634999 
 - Luís Fernando Moyses Vílas Boas - RA: 634557
 - Luís Henrique dos Santos Fedochenco Alves - RA: 638229
-- Luiz Felipe Gomes de Mendonça - RA: 634557
+- Luiz Felipe Gomes de Mendonça - RA: 604313
 
 **Professor(a):** Eduardo Lázaro
 
